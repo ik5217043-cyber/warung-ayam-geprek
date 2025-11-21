@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warung Ayam Geprek Bu Anis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Warung Ayam Geprek Bu Anis</h1>
+        <p>Pedasnya Bikin Nagih! 🔥</p>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav>
+        <a href="#tentang">Tentang</a>
+        <a href="#menu">Menu</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h2>Ayam geprek murah meriah di jamin kenyang di perut.
+              </h2>
+    </div>
+
+    <!-- TENTANG -->
+    <section id="tentang">
+        <h2>Tentang Kami</h2>
+        <p>
+            Warung Ayam Geprek Bu Anis adalah warung yang tempatnya di kecamatan colomadu kab.karanganyar di jateng ,kami menyediakan Makanan,dan minuman bisa makan di tempat bisa juga di bungkus
+        </p>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu">
+   <h2>Menu makanan</h2>
+
+        <div class="menu-list">
+            <div class="menu-item">
+                <h3>Nasi ayam Geprek</h3>
+                <p>Rp 10.000</p>
+            </div>
+
+            <div class="menu-item">
+                <h3>Nasi Ayam penyet</h3>
+                <p>Rp 10.000</p>
+            </div>
+
+            <div class="menu-item">
+                <h3>Nasi telur penyet+tahu tempe</h3>
+                <p>Rp 10.000</p>
+            </div>
+
+            <div class="menu-item">
+                <h3>Nasi Tempe/tahu Penyet</h3>
+                <p>Rp 8.000</p>
+        <!-- MENU --> <h2>Menu minuman</h2>
+
+
+    <h3>Nutrisari</h3>
+                <p>Rp 4.000</p><section id="menu">
+  
+        <div class="menu-list">
+            <div class="menu-item">
+                <h3>Teh/Kampul/es teh</h3>
+                <p>Rp 3.000</p>
+            </div>
+
+            <div class="menu-item">
+            </div>
+
+            <div class="menu-item">
+                <h3>Es jeruk/Jeruk anget</h3>
+                <p>Rp 5.000</p>
+            </div>
+
+            <div class="menu-item">
+                <h3>Drink beng beng</h3>
+                <p>Rp 5.000</p> <section id="menu">
+   
+
+        <div class="menu-list">
+            <div class="menu-item">
+                <h3>Chocolatos</h3>
+                <p>Rp 5.000</p>
+            </div>
+
+            <div class="menu-item">
+                <h3>Kopi anget/Es Kopi</h3>
+                <p>Rp 4.000/5.000</p>
+            </div>
+
+            <div class="menu-item">
+                <h3>Susu panas/Es Susu</h3>
+                <p>Rp 4.000</p>
+            </div>
+
+            <div class="menu-item">
+                <h3>Dll</h3>
+                <p></p>
+                    
+                
+
+                
+                
+            </div>
+        </div>
+
+        <button class="btn-order" onclick="pesan()">Pesan Sekarang</button>
+    </section>
+
+    <!-- GALERI -->
+    <section id="galeri">
+        <h2>Galeri</h2>
+        <div class="galeri-container">
+            <img src="https://source.unsplash.com/400x300/?fried-chicken" alt="Ayam Geprek">
+            <img src="https://source.unsplash.com/400x300/?spicy-food" alt="Makanan Pedas">
+            <img src="https://source.unsplash.com/400x300/?indonesian-food" alt="Makanan Indonesia">
+        </div>
+    </section>
+
+    <!--alamat -->
+    <section id="alamat">
+        <h2>alamat</h2>
+        <p>📍 Alamat: Jl. Adisucipto colomadu</p>
+        <a href="https://wa.me/+62 889 8379 0772" target="_blank">
+            <img src="path-ke-ikon-whatsapp.png" alt="Hubungi Kami di whatsapp">
+        
+        <p>🕒 Buka jam 10 pagi – 10 malem WIB</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Warung Ayam Geprek Bu Anis</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="sidebar">
+        <div class="header">
+            <h2>WhatsApp</h2>
+        </div>
+        <div class="chat-list">
+            <div class="chat-item active">
+                <img src="https://via.placeholder.com/40" alt="">
+                <div>
+                    <h4></h4>
+                    <p>silahkan hubungi kami dengan nomor di bawah ini</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="chat-area">
+        <div class="chat-header">
+            <img src="https://via.placeholder.com/40" alt="">
+            <h4>+62 889 8379 0772</h4>
+            
+            <h4>+62 888 1907 963</h4>
+
+        </div>
+
+        <div class="messages" id="messages"></div>
+
+        <div class="input-area">
+            <input type="text" id="messageInput" placeholder="Ketik pesan..." />
+            <button id="sendBtn">Kirim</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warung Ayam Geprek Bu Anis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Warung Ayam Geprek Bu Anis</h1>
+        <p>Pedasnya Bikin Nagih! 🔥</p>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav>
+        <a href="#tentang">Tentang</a>
+        <a href="#menu">Menu</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h2>Ayam geprek murah meriah di jamin kenyang di perut.
+              </h2>
+    </div>
+
+    <!-- TENTANG -->
+    <section id="tentang">
+        <h2>Tentang Kami</h2>
+        <p>
+            Warung Ayam Geprek Bu Anis adalah warung yang tempatnya di kecamatan colomadu kab.karanganyar di jateng ,kami menyediakan Makanan,dan minuman bisa makan di tempat bisa juga di bungkus
+        </p>
+    </section>
